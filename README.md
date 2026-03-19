@@ -1,2 +1,1 @@
-# ui5_start
-test ui5
+# UI5 Start Project
